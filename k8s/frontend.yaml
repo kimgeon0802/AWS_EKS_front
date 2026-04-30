@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ${FRONTEND_IMAGE}
+          image: 805400277714.dkr.ecr.us-east-2.amazonaws.com/sample-app/frontend
           ports:
             - containerPort: 80
           readinessProbe:
